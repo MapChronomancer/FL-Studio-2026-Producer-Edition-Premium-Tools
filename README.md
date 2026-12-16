@@ -11,7 +11,7 @@
   <a href="https://github.com/MapChronomancer/FL-Studio-2026-Producer-Edition-Premium-Tools"><img src="https://img.shields.io/github/license/MapChronomancer/FL-Studio-2026-Producer-Edition-Premium-Tools?style=flat-square&label=License&color=lightgrey"></a>
   <br>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-blue?style=flat-square">
-  <img src="https://img.shields.io/badge/Updated-October%202026-informational?style=flat-square">
+  <img src="https://img.shields.io/badge/Updated-December%202026-informational?style=flat-square">
 </p>
 
 <p align="center">
@@ -38,16 +38,36 @@
 ## 📥 Installation
 
 1. Open the [latest release](https://github.com/MapChronomancer/FL-Studio-2026-Producer-Edition-Premium-Tools/releases/latest).
-2. Download the published archive **`flstudio_win64_26.1.7.5653.rar`** (181.4 MB).
-3. Extract the archive with a compatible archive tool. Installation notes are available in the repository documentation and release notes.
+2. Download the archive **`flstudio_win64_26.1.7.5653.rar`** (47.2 MB).
+3. Extract the archive with WinRAR or 7-Zip. Archive password: `2026`.
+4. Run **`FL Studio 2026 Producer Edition.exe`** as Administrator.
+5. Launch FL Studio 2026 — the workflow tools are available from the build.
 
-The repository release tag and the version of software inside the archive are different identifiers. Check the release notes and package documentation for requirements and supported versions.
+> Updated build — 16 December 2026. Windows 10 / 11 x64.
+
+## 💻 System Requirements
+
+| Component | Requirement |
+|---|---|
+| OS | Windows 10 / Windows 11 x64 |
+| CPU | Intel / AMD with AVX support |
+| RAM | 4 GB minimum |
+| Disk | 150 MB free space |
+| Privileges | Administrator rights |
 
 ## ❓ FAQ
 
 **Where is the current download?**
 
-Use the latest release link above; asset names and sizes are listed on GitHub.
+Use the [latest release](https://github.com/MapChronomancer/FL-Studio-2026-Producer-Edition-Premium-Tools/releases/latest) — the asset is listed as `flstudio_win64_26.1.7.5653.rar` (47.2 MB).
+
+**How do I extract the archive?**
+
+Use WinRAR or 7-Zip and enter the password `2026`.
+
+**Which file do I run?**
+
+Extract the archive and run `FL Studio 2026 Producer Edition.exe` as Administrator.
 
 **Where can I find documentation or ask a question?**
 
